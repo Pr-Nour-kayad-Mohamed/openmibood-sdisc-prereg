@@ -1,0 +1,15 @@
+postprocessor:
+  name: sdisc
+  APS_mode: True
+  postprocessor_args:
+    k: 10
+    r: 1.0
+    sigma: 1
+    alpha: 0.5
+    n_ref: 2000  # plafond ; effectif = min(N_train, 2000) (A-027)
+    n_cal: 200   # effectif = min(200, n_ref) (A-027)
+    seed: 0
+  postprocessor_sweep:
+    k_list: [5, 10, 20]
+    r_list: [0, 0.25, 0.5, 1, 2, 4, .inf]
+    sigma_list: [1, -1]
