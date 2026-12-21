@@ -1,0 +1,6 @@
+brats/BraTS-GLI-00010/BraTS-GLI-00010-000-t1c/slice_001.png 1
+brats/BraTS-GLI-00010/BraTS-GLI-00010-000-t1c/slice_002.png 1
+brats/BraTS-GLI-00011/BraTS-GLI-00011-000-t1c/slice_001.png 1
+brats/BraTS-GLI-00011/BraTS-GLI-00011-000-t1c/slice_002.png 1
+brats/BraTS-GLI-00012/BraTS-GLI-00012-000-t1c/slice_001.png 1
+brats/BraTS-GLI-00012/BraTS-GLI-00012-000-t1c/slice_002.png 1

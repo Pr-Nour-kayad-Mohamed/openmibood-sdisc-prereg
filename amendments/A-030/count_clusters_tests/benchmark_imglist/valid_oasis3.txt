@@ -1,0 +1,6 @@
+oasis3/OAS30001/sub-OAS30001_ses-d0001_T1w/slice_001.png 0
+oasis3/OAS30001/sub-OAS30001_ses-d0002_T1w/slice_002.png 0
+oasis3/OAS30002/sub-OAS30002_ses-d0001_T1w/slice_001.png 0
+oasis3/OAS30002/sub-OAS30002_ses-d0002_T1w/slice_002.png 0
+oasis3/OAS30003/sub-OAS30003_ses-d0001_T1w/slice_001.png 0
+oasis3/OAS30003/sub-OAS30003_ses-d0002_T1w/slice_002.png 0
